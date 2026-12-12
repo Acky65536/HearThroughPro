@@ -1,7 +1,6 @@
 # Hear Through Pro
 
 A custom GarageBand project that enables external sound pass-through (ambient sound) even on earphones and headphones that do not natively support features like Live Listen.
-
 Unlike conventional methods, this system uses GarageBand's real-time monitoring along with Apple's built-in plug-ins to tune the incoming audio. If the default tuning doesn't suit you, you can freely customize it to your liking.
 
 ## Key Features
