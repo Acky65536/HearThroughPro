@@ -7,19 +7,19 @@ Unlike conventional methods, this system uses GarageBand's real-time monitoring 
 ## Key Features
 
 * **100% Free & Ad-free:**
-* Contains no advertisements or in-app purchases—enjoy external sound pass-through completely free of charge.
+Contains no advertisements or in-app purchases—enjoy external sound pass-through completely free of charge.
 
 * **Works with all earphones & headphones:**
-* Brings ambient sound pass-through to devices without built-in transparency features (such as Live Listen).
+Brings ambient sound pass-through to devices without built-in transparency features (such as Live Listen).
 
 * **Play games or listen to music simultaneously:**
-* Runs in the background so you can hear your surroundings (voices, doorbells, etc.) while gaming, watching videos, or listening to music.
+Runs in the background so you can hear your surroundings (voices, doorbells, etc.) while gaming, watching videos, or listening to music.
 
 * **Fully customizable audio:**
-* Adjust the background noise reduction and sound profile to match your environment and preferences.
+Adjust the background noise reduction and sound profile to match your environment and preferences.
 
 * **Author's listening impression:**
-* Because it uses `AUSoundIsolation` (AI) to reduce ambient noise, there may be a slight delay, but the sound quality is natural with minimal discomfort.
+Because it uses `AUSoundIsolation` (AI) to reduce ambient noise, there may be a slight delay, but the sound quality is natural with minimal discomfort.
 
 ## Signal Chain & Customization Guide
 
