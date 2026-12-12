@@ -24,6 +24,8 @@ You can customize each effect from GarageBand's plug-in settings.
 
 
 
+
+
 <img width="325" height="150" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
 
 **How to open plug-in settings:**
