@@ -17,23 +17,26 @@ You can customize each effect from GarageBand's plug-in settings.
 
 **How to open plug-in settings:**
 `Mixer Button` > `Plug-ins & EQ`
-{Insert Image Here}
+<img width="325" height="150" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
 
 * **Compressor (Distance/Dynamics):**
   Makes quiet sounds easier to hear while suppressing sudden loud noises (like a slamming door) to protect your ears.
   * Default ratio is set to `2.5:1`.
   * Lowering the ratio makes quiet sounds quieter and loud sounds louder.
   * Raising the ratio makes quiet sounds easier to hear and suppresses loud sounds.
-  {Insert Image Here}
+  <img width="325" height="150" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
+
 * **AUSoundIsolation (Noise Reduction):**
   Apple's built-in noise isolation feature. Adjust how much background noise (such as air conditioners or street noise) is reduced.
-  {Insert Image Here}
-* **AUNBandEQ or Visual EQ (Equalizer / Tone Adjustment):**
+  <img width="325" height="150" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
+
+* **Visual EQ (Equalizer / Tone Adjustment):**
   Adjusts the balance of bass, mids, and treble. You can boost the mids to hear voices more clearly or cut the lows to reduce low-frequency rumble.
-  {Insert Image Here}
+  <img width="325" height="150" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
+
 * **PeakLimiter (Used as Gain):**
   Set to `+30dB` by default to boost the overall output volume.
-  {Insert Image Here}
+  <img width="325" height="150" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
 
 ## Requirements
 * **Devices:** iPhone, iPad, Mac
@@ -43,33 +46,43 @@ You can customize each effect from GarageBand's plug-in settings.
 
 ## Initial Setup (iOS / iPadOS)
 1. Go to `Settings` > `Apps` > `GarageBand`.
-   {Insert Image Here}
+   <img width="600" height="649" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
+
 2. Enable `Background App Refresh`.
-   {Insert Image Here}
+   <img width="150" height="325" alt="Background App Reflesh" src="https://github.com/user-attachments/assets/60e48841-9288-4865-8cb3-ec060bb9ebf4" />
+
 3. Enable `Enable Apple Audio Unit Extensions`.
-   {Insert Image Here}
+   <img width="150" height="325" alt="Enable AU Extentions" src="https://github.com/user-attachments/assets/48410786-1a50-464f-9dca-e43f902439f3" />
+
 4. Download `Hear Through Pro.band.zip`.
 5. Open the **Files** app and unzip `Hear Through Pro.band.zip`.
-   {Insert Image Here}
+   <img width="150" height="325" alt="IMG_5155" src="https://github.com/user-attachments/assets/0958bdf5-1156-4f78-a77f-a1dc07cdcede" />
+<img width="150" height="325" alt="Uncompress" src="https://github.com/user-attachments/assets/060bcecd-1038-41dc-8082-7a750e853b4a" />
+
 6. Open the unzipped `Hear Through Pro.band` in GarageBand.
-   {Insert Image Here}
+   <img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/34a3de47-dca3-42cb-8d6a-0a7b02a593c5" />
+
 7. Inside `Hear Through Pro.band`, go to `Settings` > `Advanced`.
-   {Insert Image Here}
+   <img width="649" height="600" alt="Advanced Settings" src="https://github.com/user-attachments/assets/67cdd137-5808-4928-bff0-d4b48b6a394e" />
+
 8. Enable `Run in Background`.
-   {Insert Image Here}
 9. Enable `Multitrack Recording`.
-   {Insert Image Here}
+   <img width="325" height="150" alt="Settings on GarageBand" src="https://github.com/user-attachments/assets/3aba05e4-ccda-4f2e-92ca-a7afce51d038" />
 
 ## How to Use
 1. Connect your earphones or headphones to your device.
 2. Open `Hear Through Pro.band` in GarageBand.
-   {Insert Image Here}
+   <img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/c78e5b9e-a78a-45da-ab50-67edf33801cb" />
+
 3. To protect your ears and gear, make sure the **Hear Through** track volume is set to `0`.
-   {Insert Image Here}
+   <img width="325" height="150" alt="Volume Zero" src="https://github.com/user-attachments/assets/cc8828fd-7128-442b-8a56-6bb5f6d8a0ca" />
+
 4. Turn **Monitoring** ON (the monitoring icon will turn orange).
-   {Insert Image Here}
+   <img width="325" height="150" alt="Monitoring On" src="https://github.com/user-attachments/assets/f34f9a85-8f4b-4454-8642-b5a56135f576" />
+
 5. Adjust the **Hear Through** track volume to a comfortable level.
-   {Insert Image Here}
+   <img width="325" height="150" alt="Change Volume" src="https://github.com/user-attachments/assets/c898889d-3e54-4550-97a5-82d3a3167c8d" />
+
 6. You can now switch to a game or music app, and ambient sound pass-through will continue in the background.
 
 ## Q&A
@@ -103,25 +116,28 @@ This project file contains no copyrighted materials, external audio assets, or t
 
 GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
 
-プラグイン設定画面を開く方法
-ミキサーボタン > プラグインとEQ
-{ここで画像}
+**プラグイン設定画面を開く方法**
+`ミキサーボタン` > `プラグインとEQ`
+<img width="325" height="150" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
 
 * **Compressor（音の遠近補正）:**
   小さな音を聞き取りやすくしつつ、ドアが閉まる音などの「突然の大きな音」を抑えて耳を守る役割をします。
   * デフォルトでは `2.5:1` に設定されています。
   * 比率を下げるほど、小さな音が聞こえにくく、大きな音が大きく聞こえます。
   * 比率を上げるほど、小さな音を聞こえやすくし、大きな音を抑えます。
-  {ここで画像}
+  <img width="325" height="150" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
+  
 * **AUSoundIsolation（環境ノイズ除去）:**
   Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
-  {ここで画像}
-* **AUNBandEQ または Visual EQ（イコライザー / 音質調整）:**
+  <img width="325" height="150" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
+
+* **Visual EQ（イコライザー / 音質調整）:**
   低音・中音・高音のバランスを調整できます。「人の声をもっとハッキリさせたい（中音域アップ）」「ゴーッという低い雑音を減らしたい（低音域カット）」といった調整が可能です。
-  {ここで画像}
+  <img width="325" height="150" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
+
 * **PeakLimiter（ゲインとして使用）:**
   デフォルトでは +30dB に設定してあります。
-  {ここで画像}
+  <img width="325" height="150" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
 
 ## 動作環境
 * **対応デバイス:** iPhone, iPad, Mac
@@ -131,33 +147,43 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 ## 初回のセットアップ
 1. `設定` > `アプリ` > `GarageBand` に移動します。
-   {ここで画像}
+   <img width="600" height="649" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
+
 2. `アプリのバックグラウンド更新` を有効にします。
-   {ここで画像}
+   <img width="150" height="325" alt="Background App Reflesh" src="https://github.com/user-attachments/assets/60e48841-9288-4865-8cb3-ec060bb9ebf4" />
+
 3. `Apple製Audio Unit拡張機能を有効にする` を有効にします。
-   {ここで画像}
+   <img width="150" height="325" alt="Enable AU Extentions" src="https://github.com/user-attachments/assets/48410786-1a50-464f-9dca-e43f902439f3" />
+
 4. `Hear Through Pro.band.zip` をダウンロードします。
 5. ファイルアプリを開き、ダウンロードした `Hear Through Pro.band.zip` を解凍します。
-   {ここで画像}
+   <img width="150" height="325" alt="IMG_5155" src="https://github.com/user-attachments/assets/0958bdf5-1156-4f78-a77f-a1dc07cdcede" />
+<img width="150" height="325" alt="Uncompress" src="https://github.com/user-attachments/assets/060bcecd-1038-41dc-8082-7a750e853b4a" />
+
 6. 解凍した `Hear Through Pro.band` をGarageBandで開きます。
-   {ここで画像}
+   <img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/34a3de47-dca3-42cb-8d6a-0a7b02a593c5" />
+
 7. `Hear Through Pro.band` にて、`設定` > `詳細` に移動します。
-   {ここで画像}
+   <img width="649" height="600" alt="Advanced Settings" src="https://github.com/user-attachments/assets/67cdd137-5808-4928-bff0-d4b48b6a394e" />
+
 8. `バックグラウンドで実行` を有効にします。
-   {ここで画像}
 9. `マルチトラック録音` を有効にします。
-   {ここで画像}
+   <img width="325" height="150" alt="Settings on GarageBand" src="https://github.com/user-attachments/assets/3aba05e4-ccda-4f2e-92ca-a7afce51d038" />
 
 ## 使い方
 1. イヤホン・ヘッドホンを端末に接続します。
 2. `Hear Through Pro.band` をGarageBandで開きます。
-   {ここで画像}
+   <img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/c78e5b9e-a78a-45da-ab50-67edf33801cb" />
+
 3. 耳や機材へのダメージを防ぐため、Hear Through トラックのボリュームが `0` になっていることを確認してください。
-   {ここで画像}
+   <img width="325" height="150" alt="Volume Zero" src="https://github.com/user-attachments/assets/cc8828fd-7128-442b-8a56-6bb5f6d8a0ca" />
+
 4. モニタリングをオンにします（モニタリングのボタンが橙色になります）。
-   {ここで画像}
+   <img width="325" height="150" alt="Monitoring On" src="https://github.com/user-attachments/assets/f34f9a85-8f4b-4454-8642-b5a56135f576" />
+
 5. Hear Through トラックのボリュームを調整します。
-   {ここで画像}
+   <img width="325" height="150" alt="Change Volume" src="https://github.com/user-attachments/assets/c898889d-3e54-4550-97a5-82d3a3167c8d" />
+
 6. そのままゲームや音楽アプリを開いても、バックグラウンドで外音取り込みが継続します。
 
 ## Q&A
