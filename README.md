@@ -200,58 +200,58 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 ## 初回のセットアップ
 
-1. `設定` > `アプリ` > `GarageBand` に移動します。
-
 <img width="600" height="649" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
 
-2. `アプリのバックグラウンド更新` を有効にします。
+1. `設定` > `アプリ` > `GarageBand` に移動します。
 
 <img width="150" height="325" alt="Background App Reflesh" src="https://github.com/user-attachments/assets/60e48841-9288-4865-8cb3-ec060bb9ebf4" />
 
-3. `Apple製Audio Unit拡張機能を有効にする` を有効にします。
+2. `アプリのバックグラウンド更新` を有効にします。
 
 <img width="150" height="325" alt="Enable AU Extentions" src="https://github.com/user-attachments/assets/48410786-1a50-464f-9dca-e43f902439f3" />
 
+3. `Apple製Audio Unit拡張機能を有効にする` を有効にします。
+
 4. `Hear Through Pro.band.zip` をダウンロードします。
    
-5. ファイルアプリを開き、ダウンロードした `Hear Through Pro.band.zip` を解凍します。
-
 <img width="150" height="325" alt="IMG_5155" src="https://github.com/user-attachments/assets/0958bdf5-1156-4f78-a77f-a1dc07cdcede" />
 <img width="150" height="325" alt="Uncompress" src="https://github.com/user-attachments/assets/060bcecd-1038-41dc-8082-7a750e853b4a" />
 
-6. 解凍した `Hear Through Pro.band` をGarageBandで開きます。
+5. ファイルアプリを開き、ダウンロードした `Hear Through Pro.band.zip` を解凍します。
 
 <img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/34a3de47-dca3-42cb-8d6a-0a7b02a593c5" />
 
-7. `Hear Through Pro.band` にて、`設定` > `詳細` に移動します。
+6. 解凍した `Hear Through Pro.band` をGarageBandで開きます。
 
 <img width="649" height="600" alt="Advanced Settings" src="https://github.com/user-attachments/assets/67cdd137-5808-4928-bff0-d4b48b6a394e" />
+
+7. `Hear Through Pro.band` にて、`設定` > `詳細` に移動します。
+
+<img width="325" height="150" alt="Settings on GarageBand" src="https://github.com/user-attachments/assets/3aba05e4-ccda-4f2e-92ca-a7afce51d038" />
 
 8. `バックグラウンドで実行` を有効にします。
    
 9. `マルチトラック録音` を有効にします。
 
-<img width="325" height="150" alt="Settings on GarageBand" src="https://github.com/user-attachments/assets/3aba05e4-ccda-4f2e-92ca-a7afce51d038" />
-
 ## 使い方
 
 1. イヤホン・ヘッドホンを端末に接続します。
 
-2. `Hear Through Pro.band` をGarageBandで開きます。
-
 <img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/c78e5b9e-a78a-45da-ab50-67edf33801cb" />
 
-3. 耳や機材へのダメージを防ぐため、Hear Through トラックのボリュームが `0` になっていることを確認してください。
+2. `Hear Through Pro.band` をGarageBandで開きます。
 
 <img width="325" height="150" alt="Volume Zero" src="https://github.com/user-attachments/assets/cc8828fd-7128-442b-8a56-6bb5f6d8a0ca" />
 
-4. モニタリングをオンにします（モニタリングのボタンが橙色になります）。
+3. 耳や機材へのダメージを防ぐため、Hear Through トラックのボリュームが `0` になっていることを確認してください。
 
 <img width="325" height="150" alt="Monitoring On" src="https://github.com/user-attachments/assets/f34f9a85-8f4b-4454-8642-b5a56135f576" />
 
-5. Hear Through トラックのボリュームを調整します。
+4. モニタリングをオンにします（モニタリングのボタンが橙色になります）。
 
 <img width="325" height="150" alt="Change Volume" src="https://github.com/user-attachments/assets/c898889d-3e54-4550-97a5-82d3a3167c8d" />
+
+5. Hear Through トラックのボリュームを調整します。
 
 6. そのままゲームや音楽アプリを開いても、バックグラウンドで外音取り込みが継続します。
 
