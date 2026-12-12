@@ -6,15 +6,20 @@ Unlike conventional methods, this system uses GarageBand's real-time monitoring 
 
 ## Key Features
 
-* **100% Free & Ad-free:** Contains no advertisements or in-app purchases—enjoy external sound pass-through completely free of charge.
+* **100% Free & Ad-free:**
+  Contains no advertisements or in-app purchases—enjoy external sound pass-through completely free of charge.
 
-* **Works with all earphones & headphones:** Brings ambient sound pass-through to devices without built-in transparency features (such as Live Listen).
+* **Works with all earphones & headphones:**
+  Brings ambient sound pass-through to devices without built-in transparency features (such as Live Listen).
 
-* **Play games or listen to music simultaneously:** Runs in the background so you can hear your surroundings (voices, doorbells, etc.) while gaming, watching videos, or listening to music.
+* **Play games or listen to music simultaneously:**
+  Runs in the background so you can hear your surroundings (voices, doorbells, etc.) while gaming, watching videos, or listening to music.
 
-* **Fully customizable audio:** Adjust the background noise reduction and sound profile to match your environment and preferences.
+* **Fully customizable audio:**
+  Adjust the background noise reduction and sound profile to match your environment and preferences.
 
-* **Author's listening impression:** Because it uses `AUSoundIsolation` (AI) to reduce ambient noise, there may be a slight delay, but the sound quality is natural with minimal discomfort.
+* **Author's listening impression:**
+  Because it uses `AUSoundIsolation` (AI) to reduce ambient noise, there may be a slight delay, but the sound quality is natural with minimal discomfort.
 
 ## Signal Chain & Customization Guide
 
@@ -23,15 +28,11 @@ Unlike conventional methods, this system uses GarageBand's real-time monitoring 
 You can customize each effect from GarageBand's plug-in settings.
 
 
-
-
-
 <img width="325" height="150" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
 
 **How to open plug-in settings:**
 
 `Mixer Button` > `Plug-ins & EQ`
-
 
 
 <img width="325" height="150" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
@@ -43,19 +44,16 @@ You can customize each effect from GarageBand's plug-in settings.
   * Raising the ratio makes quiet sounds easier to hear and suppresses loud sounds.
 
 
-
 <img width="325" height="150" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
 
 * **AUSoundIsolation (Noise Reduction):**
   Apple's built-in noise isolation feature. Adjust how much background noise (such as air conditioners or street noise) is reduced.
 
 
-
 <img width="325" height="150" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
 
 * **Visual EQ (Equalizer / Tone Adjustment):**
   Adjusts the balance of bass, mids, and treble. You can boost the mids to hear voices more clearly or cut the lows to reduce low-frequency rumble.
-
 
 
 <img width="325" height="150" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
