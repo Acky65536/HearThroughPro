@@ -7,23 +7,18 @@ Unlike conventional methods, this system uses GarageBand's real-time monitoring 
 ## Key Features
 
 * **100% Free & Ad-free:**
-  
   Contains no advertisements or in-app purchases—enjoy external sound pass-through completely free of charge.
 
 * **Works with all earphones & headphones:**
-  
   Brings ambient sound pass-through to devices without built-in transparency features (such as Live Listen).
 
 * **Play games or listen to music simultaneously:**
-  
   Runs in the background so you can hear your surroundings (voices, doorbells, etc.) while gaming, watching videos, or listening to music.
 
 * **Fully customizable audio:**
-  
   Adjust the background noise reduction and sound profile to match your environment and preferences.
 
 * **Author's listening impression:**
-  
   Because it uses `AUSoundIsolation` (AI) to reduce ambient noise, there may be a slight delay, but the sound quality is natural with minimal discomfort.
 
 ## Signal Chain & Customization Guide
@@ -142,30 +137,40 @@ This project file contains no copyrighted materials, external audio assets, or t
 
 
 # 日本語 (Japanese)
+
 外部音取り込み機能（ライブリスニングなど）が利用できないイヤホンやヘッドフォンでも外部音を取り込めるようにしました。
 しかし、従来の方法とは異なりGarageBandのモニタリング機能を活用して周囲の音を取り込みます。
 ただ取り込むだけではなく、Apple純正のプラグインを使ってチューニングいたしました。
 また、そのチューニングが自分に合わなかった場合でも、自分の好みに合わせてチューニングが可能です。
 
 ## 主な特徴
-* **完全無料・広告なし:** 広告や課金要素などは一切含まれておらず、完全無料で外部音取り込みをお楽しみいただけます。
-* **全てのイヤホン・ヘッドホンで利用可能:** 外部音取り込み機能（ライブリスニングなど）が利用できないイヤホン・ヘッドホンで外音を取り込めます。
-* **ゲームや音楽を聴きながら使える:** バックグラウンドで動作するため、ゲームや動画・音楽を楽しみながら周囲の音（呼びかけやインターホンなど）を同時に聞くことができます。
-* **自分好みに音響をカスタマイズ可能:** 雑音のカット具合や音の聴こえ方を、自分の環境や好みに合わせて自由に調整できます。
-* **私の聴感:** 環境ノイズを減らすAUSoundIsolation(人工知能)を使用しているため、若干遅れて聞こえる場合があります。音質は違和感の少ない自然な聴こえ方です。
+
+* **完全無料・広告なし:**
+  広告や課金要素などは一切含まれておらず、完全無料で外部音取り込みをお楽しみいただけます。
+* **全てのイヤホン・ヘッドホンで利用可能:**
+  外部音取り込み機能（ライブリスニングなど）が利用できないイヤホン・ヘッドホンで外音を取り込めます。
+* **ゲームや音楽を聴きながら使える:**
+  バックグラウンドで動作するため、ゲームや動画・音楽を楽しみながら周囲の音（呼びかけやインターホンなど）を同時に聞くことができます。
+* **自分好みに音響をカスタマイズ可能:**
+  雑音のカット具合や音の聴こえ方を、自分の環境や好みに合わせて自由に調整できます。
+* **私の聴感:**
+  環境ノイズを減らすAUSoundIsolation(人工知能)を使用しているため、若干遅れて聞こえる場合があります。音質は違和感の少ない自然な聴こえ方です。
 
 ## 信号の流れ（シグナルチェーン）とカスタマイズ方法
+
 `モニタリング` > `Compressor（音の遠近補正）` > `AUSoundIsolation（環境ノイズ除去）` > `Equalizer` > `PeakLimiter（ゲインとして使用）`
 
 GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
 
 **プラグイン設定画面を開く方法**
+
 `ミキサーボタン` > `プラグインとEQ`
 
 <img width="325" height="150" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
 
 * **Compressor（音の遠近補正）:**
   小さな音を聞き取りやすくしつつ、ドアが閉まる音などの「突然の大きな音」を抑えて耳を守る役割をします。
+  
   * デフォルトでは `2.5:1` に設定されています。
   * 比率を下げるほど、小さな音が聞こえにくく、大きな音が大きく聞こえます。
   * 比率を上げるほど、小さな音を聞こえやすくし、大きな音を抑えます。
@@ -188,12 +193,14 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 <img width="325" height="150" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
 
 ## 動作環境
+
 * **対応デバイス:** iPhone, iPad, Mac
 * **推奨OS:** iOS 18 / iPadOS 18 / macOS Sequoia 以降推奨（※OS 17.7.10で作成）
 * **必要アプリ:** GarageBand
 * **推奨機器:** イヤホン・ヘッドホン（※遅延防止のため有線を強く推奨）
 
 ## 初回のセットアップ
+
 1. `設定` > `アプリ` > `GarageBand` に移動します。
 
 <img width="600" height="649" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
@@ -207,6 +214,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 <img width="150" height="325" alt="Enable AU Extentions" src="https://github.com/user-attachments/assets/48410786-1a50-464f-9dca-e43f902439f3" />
 
 4. `Hear Through Pro.band.zip` をダウンロードします。
+   
 5. ファイルアプリを開き、ダウンロードした `Hear Through Pro.band.zip` を解凍します。
 
 <img width="150" height="325" alt="IMG_5155" src="https://github.com/user-attachments/assets/0958bdf5-1156-4f78-a77f-a1dc07cdcede" />
@@ -221,12 +229,15 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 <img width="649" height="600" alt="Advanced Settings" src="https://github.com/user-attachments/assets/67cdd137-5808-4928-bff0-d4b48b6a394e" />
 
 8. `バックグラウンドで実行` を有効にします。
+   
 9. `マルチトラック録音` を有効にします。
 
 <img width="325" height="150" alt="Settings on GarageBand" src="https://github.com/user-attachments/assets/3aba05e4-ccda-4f2e-92ca-a7afce51d038" />
 
 ## 使い方
+
 1. イヤホン・ヘッドホンを端末に接続します。
+
 2. `Hear Through Pro.band` をGarageBandで開きます。
 
 <img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/c78e5b9e-a78a-45da-ab50-67edf33801cb" />
@@ -246,13 +257,17 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 6. そのままゲームや音楽アプリを開いても、バックグラウンドで外音取り込みが継続します。
 
 ## Q&A
+
 **Q. 外音取り込みをした状態でイヤホン・ヘッドホンを抜いても大丈夫ですか？**
+
 場合によって異なりますが、GarageBandのシステム上、デバイス本体のスピーカーからはモニタリングしないためハウリングもしません。外部ヘッドホン・イヤホンから本体のスピーカーに切り替わる場合なら大丈夫です。
 ただし、**外部スピーカーに接続している場合**はハウリングする可能性がございますので、モニタリングをオフにしてからイヤホン・ヘッドホンをお抜きください。
 
 **Q. 外部音取り込みによって挙動が変わったりしませんか？**
+
 外部音取り込みは本体のマイクを使うため、デバイスの振動が機能しなくなります。
 また、このようなことはほとんどございませんが、アプリによってはマイクが利用できなかったり音が鳴らない場合もございます。
 
 ## 本プロジェクトについて
+
 本プロジェクトには著作物、オーディオ素材、プラグインなどは含まれておりません。
