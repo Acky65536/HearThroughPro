@@ -161,11 +161,13 @@ This project file contains no copyrighted materials, external audio assets, or t
 
 GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
 
+<img width="325" height="150" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
+
 **プラグイン設定画面を開く方法**
 
 `ミキサーボタン` > `プラグインとEQ`
 
-<img width="325" height="150" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
+<img width="325" height="150" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
 
 * **Compressor（音の遠近補正）:**
   小さな音を聞き取りやすくしつつ、ドアが閉まる音などの「突然の大きな音」を抑えて耳を守る役割をします。
@@ -173,23 +175,21 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
   * デフォルトでは `2.5:1` に設定されています。
   * 比率を下げるほど、小さな音が聞こえにくく、大きな音が大きく聞こえます。
   * 比率を上げるほど、小さな音を聞こえやすくし、大きな音を抑えます。
-
-<img width="325" height="150" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
   
+<img width="325" height="150" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
+
 * **AUSoundIsolation（環境ノイズ除去）:**
   Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
 
-<img width="325" height="150" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
+<img width="325" height="150" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
 
 * **Visual EQ（イコライザー / 音質調整）:**
   低音・中音・高音のバランスを調整できます。「人の声をもっとハッキリさせたい（中音域アップ）」「ゴーッという低い雑音を減らしたい（低音域カット）」といった調整が可能です。
 
-<img width="325" height="150" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
+<img width="325" height="150" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
 
 * **PeakLimiter（ゲインとして使用）:**
   デフォルトでは +30dB に設定してあります。
-
-<img width="325" height="150" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
 
 ## 動作環境
 
