@@ -27,40 +27,35 @@ Unlike conventional methods, this system uses GarageBand's real-time monitoring 
 
 You can customize each effect from GarageBand's plug-in settings.
 
-
 <img width="325" height="150" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
 
 **How to open plug-in settings:**
 
 `Mixer Button` > `Plug-ins & EQ`
 
-
 <img width="325" height="150" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
 
 * **Compressor (Distance/Dynamics):**
   Makes quiet sounds easier to hear while suppressing sudden loud noises (like a slamming door) to protect your ears.
+  
   * Default ratio is set to `2.5:1`.
   * Lowering the ratio makes quiet sounds quieter and loud sounds louder.
   * Raising the ratio makes quiet sounds easier to hear and suppresses loud sounds.
-
 
 <img width="325" height="150" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
 
 * **AUSoundIsolation (Noise Reduction):**
   Apple's built-in noise isolation feature. Adjust how much background noise (such as air conditioners or street noise) is reduced.
 
-
 <img width="325" height="150" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
 
 * **Visual EQ (Equalizer / Tone Adjustment):**
   Adjusts the balance of bass, mids, and treble. You can boost the mids to hear voices more clearly or cut the lows to reduce low-frequency rumble.
 
-
 <img width="325" height="150" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
 
 * **PeakLimiter (Used as Gain):**
   Set to `+30dB` by default to boost the overall output volume.
-
 
 ## Requirements
 
@@ -75,89 +70,70 @@ You can customize each effect from GarageBand's plug-in settings.
 
 1. Go to `Settings` > `Apps` > `GarageBand`.
 
-
-
 <img width="150" height="325" alt="Background App Reflesh" src="https://github.com/user-attachments/assets/60e48841-9288-4865-8cb3-ec060bb9ebf4" />
+
 2. Enable `Background App Refresh`.
-
-
 
 <img width="150" height="325" alt="Enable AU Extentions" src="https://github.com/user-attachments/assets/48410786-1a50-464f-9dca-e43f902439f3" />
 
 3. Enable `Enable Apple Audio Unit Extensions`.
 
-
 4. Download `Hear Through Pro.band.zip`.
-
-
 
 <img width="150" height="325" alt="IMG_5155" src="https://github.com/user-attachments/assets/0958bdf5-1156-4f78-a77f-a1dc07cdcede" />
 <img width="150" height="325" alt="Uncompress" src="https://github.com/user-attachments/assets/060bcecd-1038-41dc-8082-7a750e853b4a" />
 
 5. Open the **Files** app and unzip `Hear Through Pro.band.zip`.
 
-
-
 <img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/34a3de47-dca3-42cb-8d6a-0a7b02a593c5" />
 
 6. Open the unzipped `Hear Through Pro.band` in GarageBand.
-
-
 
 <img width="649" height="600" alt="Advanced Settings" src="https://github.com/user-attachments/assets/67cdd137-5808-4928-bff0-d4b48b6a394e" />
 
 7. Inside `Hear Through Pro.band`, go to `Settings` > `Advanced`.
 
-
-
 <img width="325" height="150" alt="Settings on GarageBand" src="https://github.com/user-attachments/assets/3aba05e4-ccda-4f2e-92ca-a7afce51d038" />
 
 8. Enable `Run in Background`.
+   
 9. Enable `Multitrack Recording`.
-
 
 ## How to Use
 
 1. Connect your earphones or headphones to your device.
 
-
-
 <img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/c78e5b9e-a78a-45da-ab50-67edf33801cb" />
 
 2. Open `Hear Through Pro.band` in GarageBand.
-
-
 
 <img width="325" height="150" alt="Volume Zero" src="https://github.com/user-attachments/assets/cc8828fd-7128-442b-8a56-6bb5f6d8a0ca" />
 
 3. To protect your ears and gear, make sure the **Hear Through** track volume is set to `0`.
 
-
-
 <img width="325" height="150" alt="Monitoring On" src="https://github.com/user-attachments/assets/f34f9a85-8f4b-4454-8642-b5a56135f576" />
 
 4. Turn **Monitoring** ON (the monitoring icon will turn orange).
-
-
 
 <img width="325" height="150" alt="Change Volume" src="https://github.com/user-attachments/assets/c898889d-3e54-4550-97a5-82d3a3167c8d" />
 
 5. Adjust the **Hear Through** track volume to a comfortable level.
 
-
 6. You can now switch to a game or music app, and ambient sound pass-through will continue in the background.
 
 ## Q&A
+
 **Q. Is it safe to unplug my earphones/headphones while ambient sound pass-through is active?**
+
 It depends on your setup, but by design, GarageBand does not output monitoring audio through the device's built-in speakers, so feedback (howling) will not occur when switching to the device's own speakers.
 However, **if your device is connected to external speakers**, feedback may occur. Please turn off Monitoring before unplugging your earphones/headphones.
 
 **Q. Does using this affect any device behaviors?**
+
 Because this feature uses the device's microphone continuously, device vibration (haptics) will be disabled while it is active. Also, although this rarely happens, some apps may not be able to use the microphone or may not play sound properly while it is running.
 
 ## About This Project
 This project file contains no copyrighted materials, external audio assets, or third-party plug-ins.
-
 
 
 # 日本語 (Japanese)
