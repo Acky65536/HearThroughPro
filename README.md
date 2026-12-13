@@ -1,150 +1,254 @@
-# Hear Through Pro
+# Hear Through Pro (English)
 
-A custom GarageBand project that enables external sound pass-through (ambient sound) even on earphones and headphones that do not natively support features like Live Listen.
-Unlike conventional methods, this system uses GarageBand's real-time monitoring along with Apple's built-in plug-ins to tune the incoming audio. If the default tuning doesn't suit you, you can freely customize it to your liking.
+This project lets you hear the sounds around you even when using earphones or headphones that do not support ambient sound features such as Live Listen.
 
-## Key Features
+Unlike conventional methods, it captures surrounding sounds using GarageBand's monitoring feature. It also uses Apple's built-in audio plugins to make those sounds easier to hear.
 
-* **100% Free & Ad-free:**
-  Contains no advertisements or in-app purchases—enjoy external sound pass-through completely free of charge.
+If the default tuning does not suit your preferences, you can customize it to your liking.
 
-* **Works with all earphones & headphones:**
-  Brings ambient sound pass-through to devices without built-in transparency features (such as Live Listen).
+## System Requirements
 
-* **Play games or listen to music simultaneously:**
-  Runs in the background so you can hear your surroundings (voices, doorbells, etc.) while gaming, watching videos, or listening to music.
+* **Supported devices:** iPhone, iPad, and Mac  
+  (MacBooks and iMacs can use their built-in microphones. If you are using a desktop Mac without a built-in microphone, such as a Mac mini or Mac Studio, connect an earphone/headset with a microphone or an external microphone, then select it as the input device.)
+* **Recommended OS:** iOS 18 / iPadOS 18 / macOS Sequoia or later recommended (Created on OS 17.7.10.)
+* **Required app:** GarageBand
+* **Recommended equipment:** Earphones or headphones (Wired connections are strongly recommended to avoid latency.)
 
-* **Fully customizable audio:**
-  Adjust the background noise reduction and sound profile to match your environment and preferences.
+## Main Features
 
-* **Author's listening impression:**
-  Because it uses `AUSoundIsolation` (AI) to reduce ambient noise, there may be a slight delay, but the sound quality is natural with minimal discomfort.
+* **Completely free, with no ads:**  
+  There are no ads or in-app purchases. You can use ambient sound passthrough completely free of charge.
+* **Works with a wide range of earphones and headphones:**  
+  You can hear your surroundings even with earphones or headphones that do not support ambient sound features such as Live Listen.
+* **Use it while playing games or listening to music:**  
+  Because it runs in the background, you can hear nearby sounds—such as someone calling you or the doorbell—while playing games or watching videos and listening to music.
+* **Customizable sound settings:**  
+  You can adjust noise reduction and the way surrounding sounds are heard to suit your environment and preferences.
+* **My listening impressions:**  
+  This project uses Apple's built-in `AUSoundIsolation` plugin to reduce environmental noise, so you may notice a slight audio delay. The sound quality is natural and does not feel noticeably processed.
 
-## Signal Chain & Customization Guide
+## Using It on iPhone or iPad
 
-`Monitoring` > `Compressor (Distance/Dynamics)` > `AUSoundIsolation (Noise Reduction)` > `Equalizer` > `PeakLimiter (Used as Gain)`
+### Initial Setup
 
-You can customize each effect from GarageBand's plug-in settings.
-
-<img width="325" height="150" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
-
-**How to open plug-in settings:**
-
-`Mixer Button` > `Plug-ins & EQ`
-
-<img width="325" height="150" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
-
-* **Compressor (Distance/Dynamics):**
-  Makes quiet sounds easier to hear while suppressing sudden loud noises (like a slamming door) to protect your ears.
-  
-  * Default ratio is set to `2.5:1`.
-  * Lowering the ratio makes quiet sounds quieter and loud sounds louder.
-  * Raising the ratio makes quiet sounds easier to hear and suppresses loud sounds.
-
-  <img width="325" height="150" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
-
-* **AUSoundIsolation (Noise Reduction):**
-  Apple's built-in noise isolation feature. Adjust how much background noise (such as air conditioners or street noise) is reduced.
-
-  <img width="325" height="150" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
-
-* **Visual EQ (Equalizer / Tone Adjustment):**
-  Adjusts the balance of bass, mids, and treble. You can boost the mids to hear voices more clearly or cut the lows to reduce low-frequency rumble.
-
-  <img width="325" height="150" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
-
-* **PeakLimiter (Used as Gain):**
-  Set to `+30dB` by default to boost the overall output volume.
-
-## Requirements
-
-* **Devices:** iPhone, iPad, Mac
-* **OS:** iOS 18 / iPadOS 18 / macOS Sequoia or later recommended *(Created on OS 17.7.10)*
-* **App:** GarageBand
-* **Recommended Gear:** Earphones or headphones *(Wired strongly recommended to minimize latency)*
-
-## Initial Setup (iOS / iPadOS)
-
-<img width="600" height="649" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
+<img width="554" height="600" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
 
 1. Go to `Settings` > `Apps` > `GarageBand`.
 
-<img width="150" height="325" alt="Background App Reflesh" src="https://github.com/user-attachments/assets/60e48841-9288-4865-8cb3-ec060bb9ebf4" />
+<img width="277" height="600" alt="Background App Refresh" src="https://github.com/user-attachments/assets/60e48841-9288-4865-8cb3-ec060bb9ebf4" />
 
-2. Enable `Background App Refresh`.
+2. Turn on `Background App Refresh`.
 
-<img width="150" height="325" alt="Enable AU Extentions" src="https://github.com/user-attachments/assets/48410786-1a50-464f-9dca-e43f902439f3" />
+<img width="277" height="600" alt="Enable AU Extensions" src="https://github.com/user-attachments/assets/48410786-1a50-464f-9dca-e43f902439f3" />
 
-3. Enable `Enable Apple Audio Unit Extensions`.
+3. Turn on `Enable Apple Audio Unit Extensions`.
 
 4. Download `Hear Through Pro.band.zip`.
 
-<img width="150" height="325" alt="IMG_5155" src="https://github.com/user-attachments/assets/0958bdf5-1156-4f78-a77f-a1dc07cdcede" />
-<img width="150" height="325" alt="Uncompress" src="https://github.com/user-attachments/assets/060bcecd-1038-41dc-8082-7a750e853b4a" />
+<img width="277" height="600" alt="IMG_5155" src="https://github.com/user-attachments/assets/0958bdf5-1156-4f78-a77f-a1dc07cdcede" />
+<img width="277" height="600" alt="Uncompress" src="https://github.com/user-attachments/assets/060bcecd-1038-41dc-8082-7a750e853b4a" />
 
-5. Open the **Files** app and unzip `Hear Through Pro.band.zip`.
+5. Open the Files app and unzip the downloaded `Hear Through Pro.band.zip` file.
 
-<img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/34a3de47-dca3-42cb-8d6a-0a7b02a593c5" />
+<img width="600" height="277" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/34a3de47-dca3-42cb-8d6a-0a7b02a593c5" />
 
-6. Open the unzipped `Hear Through Pro.band` in GarageBand.
+6. Open the extracted `Hear Through Pro.band` file in GarageBand.
 
-<img width="649" height="600" alt="Advanced Settings" src="https://github.com/user-attachments/assets/67cdd137-5808-4928-bff0-d4b48b6a394e" />
+<img width="600" height="554" alt="Advanced Settings" src="https://github.com/user-attachments/assets/67cdd137-5808-4928-bff0-d4b48b6a394e" />
 
-7. Inside `Hear Through Pro.band`, go to `Settings` > `Advanced`.
+7. In `Hear Through Pro.band`, go to `Settings` > `Advanced`.
 
-<img width="325" height="150" alt="Settings on GarageBand" src="https://github.com/user-attachments/assets/3aba05e4-ccda-4f2e-92ca-a7afce51d038" />
+<img width="600" height="277" alt="Settings on GarageBand" src="https://github.com/user-attachments/assets/3aba05e4-ccda-4f2e-92ca-a7afce51d038" />
 
-8. Enable `Run in Background`.
-   
-9. Enable `Multitrack Recording`.
+8. Turn on `Run in Background`.
 
-## How to Use
+9. Turn on `Multitrack Recording`.
+
+### How to Use It
 
 1. Connect your earphones or headphones to your device.
 
-<img width="325" height="150" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/c78e5b9e-a78a-45da-ab50-67edf33801cb" />
+<img width="600" height="277" alt="Hear Through Pro" src="https://github.com/user-attachments/assets/c78e5b9e-a78a-45da-ab50-67edf33801cb" />
 
 2. Open `Hear Through Pro.band` in GarageBand.
 
-<img width="325" height="150" alt="Volume Zero" src="https://github.com/user-attachments/assets/cc8828fd-7128-442b-8a56-6bb5f6d8a0ca" />
+<img width="600" height="277" alt="Volume Zero" src="https://github.com/user-attachments/assets/cc8828fd-7128-442b-8a56-6bb5f6d8a0ca" />
 
-3. To protect your ears and gear, make sure the **Hear Through** track volume is set to `0`.
+3. To protect your ears and equipment, make sure the volume of the Hear Through track is set to `0`.
 
-<img width="325" height="150" alt="Monitoring On" src="https://github.com/user-attachments/assets/f34f9a85-8f4b-4454-8642-b5a56135f576" />
+<img width="600" height="277" alt="Monitoring On" src="https://github.com/user-attachments/assets/f34f9a85-8f4b-4454-8642-b5a56135f576" />
 
-4. Turn **Monitoring** ON (the monitoring icon will turn orange).
+4. Turn on monitoring (the monitoring button will turn orange).
 
-<img width="325" height="150" alt="Change Volume" src="https://github.com/user-attachments/assets/c898889d-3e54-4550-97a5-82d3a3167c8d" />
+<img width="600" height="277" alt="Change Volume" src="https://github.com/user-attachments/assets/c898889d-3e54-4550-97a5-82d3a3167c8d" />
 
-5. Adjust the **Hear Through** track volume to a comfortable level.
+5. Adjust the volume of the Hear Through track.
 
-6. You can now switch to a game or music app, and ambient sound pass-through will continue in the background.
+6. Ambient sound passthrough will continue in the background even when you launch a game, music app, or another app.
+
+### Signal Chain and Customization
+
+`Monitoring` > `Compressor (sound distance compensation)` > `AUSoundIsolation (environmental noise reduction)` > `Equalizer (correction)` > `PeakLimiter (used as gain)` > `Equalizer (Visual EQ)`
+
+You can customize each effect from GarageBand's plugin settings screen.
+
+<img width="600" height="277" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
+
+**How to open the plugin settings screen**
+
+`Mixer button` > `Plug-ins & EQ`
+
+<img width="600" height="277" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
+
+* **Compressor (sound distance compensation):**  
+  It makes quiet sounds easier to hear while reducing sudden loud sounds, such as a door slamming, to help protect your hearing.
+  * The default ratio is set to `2.5:1`.
+  * A lower ratio makes quiet sounds harder to hear and loud sounds louder.
+  * A higher ratio makes quiet sounds easier to hear and reduces the level of loud sounds.
+
+<img width="600" height="277" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
+
+* **AUSoundIsolation (environmental noise reduction):**  
+  This is Apple's built-in noise-isolation feature. You can adjust how much environmental noise, such as air conditioner noise and traffic noise, is reduced.
+
+* **PeakLimiter (used as gain):**  
+  The audio would otherwise be too quiet, so the default setting is `+30 dB`.
+
+<img width="600" height="277" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
+
+* **Visual EQ (equalizer / sound adjustment):**  
+  You can adjust the balance of low, mid, and high frequencies. For example, you can make voices clearer by boosting the midrange, or reduce low rumbling noise by cutting the bass.
+
+## Using It on Mac
+
+### Initial Setup
+
+1. Download `Hear Through Pro.band.zip`.
+
+<img width="400" height="383" alt="Uncompress (macOS)" src="https://github.com/user-attachments/assets/1d513776-ee39-42fa-baa0-f1aad373c3a2" />
+
+2. Open Finder or the desktop, then unzip the downloaded `Hear Through Pro.band.zip` file.
+
+<img width="400" height="472" alt="Hear Through Pro (macOS)" src="https://github.com/user-attachments/assets/14d154a1-15a1-43cc-8bb1-9be4660ab848" />
+
+3. Open the extracted `Hear Through Pro.band` file in GarageBand.
+
+4. Press `Command + ,` to open GarageBand settings.
+
+<img width="400" height="346" alt="Settings (macOS)" src="https://github.com/user-attachments/assets/bc142335-a36c-4dfb-9f31-8b877bd555a5" />
+
+5. Turn on `Enable Apple Audio Unit Extensions`.
+
+<img width="400" height="346" alt="Settings 2 (macOS)" src="https://github.com/user-attachments/assets/5961ab44-d713-4471-b61d-b314c4aabc35" />
+
+6. Make sure the input device is set to `Built-in Microphone` and the output device is set to `External Headphones`.
+
+7. Close the settings window.
+
+<img width="600" height="391" alt="Track Setting (macOS)" src="https://github.com/user-attachments/assets/bcb9ccc5-1386-4194-a071-2676c063dc30" />
+
+8. In the editor, press `Option + T` to open the track header settings.
+
+<img width="400" height="213" alt="Track Setting 2 (macOS)" src="https://github.com/user-attachments/assets/c1c0e708-8afd-4f47-a193-f43aa17fbceb" />
+
+9. Make sure `Mute`, `Solo`, `Record Enable`, and `Input Monitoring` are enabled.
+
+### How to Use It
+
+1. Connect your earphones or headphones to your device.
+
+<img width="400" height="472" alt="Hear Through Pro (macOS)" src="https://github.com/user-attachments/assets/5bba438d-2105-4f22-a566-56f89324162c" />
+
+2. Open `Hear Through Pro.band` in GarageBand.
+
+<img width="400" height="346" alt="Settings 2 (macOS)" src="https://github.com/user-attachments/assets/213b6917-12b5-4c23-9281-1fb680ceb16d" />
+
+3. Press `Command + ,` to open GarageBand settings, and make sure the input device is set to `Built-in Microphone` and the output device is set to `External Headphones`.
+
+<img width="400" height="305" alt="Volume Zero (macOS)" src="https://github.com/user-attachments/assets/fcdc331c-7573-49f6-b3bd-c028e0ca0dc1" />
+
+4. To protect your ears and equipment, make sure the volume of the Hear Through track is set to `0`.
+
+<img width="400" height="317" alt="Monitoring On (macOS)" src="https://github.com/user-attachments/assets/d59396f8-0546-45bf-8923-c9b09ef9e3a0" />
+
+5. Turn on monitoring (the monitoring button will turn orange).
+
+<img width="400" height="351" alt="Change Volume (macOS)" src="https://github.com/user-attachments/assets/e9909af6-acf2-4f8c-bd3e-41b57dbb11fd" />
+
+6. Adjust the volume of the Hear Through track.
+
+7. Ambient sound passthrough will continue in the background even when you launch a game, music app, or another app.
+
+### Signal Chain and Customization
+
+`Monitoring` > `Multiband Compressor (sound distance compensation)` > `AUSoundIsolation (environmental noise reduction)` > `Equalizer (correction)` > `PeakLimiter (used as gain)` > `Equalizer (Visual EQ)`
+
+You can customize each effect from GarageBand's plugin settings screen.
+
+<img width="600" height="391" alt="Plugin Setting (macOS)" src="https://github.com/user-attachments/assets/c9fd306b-5c3b-4f5a-a07f-ada523551f28" />
+
+**How to open the plugin settings screen**
+
+`Mixer button` > `Plug-ins & EQ`
+
+<img width="400" height="598" alt="Comp (macOS)" src="https://github.com/user-attachments/assets/ab6ecf68-1f95-46b2-8a97-3558357ee176" />
+<img width="600" height="133" alt="Comp 2 (macOS)" src="https://github.com/user-attachments/assets/41f42619-58c7-4eaa-989a-e6229226c7d3" />
+
+* **Multiband Compressor (sound distance compensation):**  
+  It makes quiet sounds easier to hear while reducing sudden loud sounds, such as a door slamming, to help protect your hearing.
+  * The default ratio is set to `2.5:1`.
+  * A lower ratio makes quiet sounds harder to hear and loud sounds louder.
+  * A higher ratio makes quiet sounds easier to hear and reduces the level of loud sounds.
+  * To help protect your ears and equipment, higher frequencies are compressed more strongly.
+
+<img width="400" height="144" alt="AUSoundIsolation (macOS)" src="https://github.com/user-attachments/assets/1f58a7ad-2a8a-48fc-b143-3be215e3fd90" />
+
+* **AUSoundIsolation (environmental noise reduction):**  
+  This is Apple's built-in noise-isolation feature. You can adjust how much environmental noise, such as air conditioner noise and traffic noise, is reduced.
+
+* **PeakLimiter (used as gain):**  
+  The audio would otherwise be too quiet, so the default setting is `+30 dB`.
+
+<img width="600" height="391" alt="EQ (macOS)" src="https://github.com/user-attachments/assets/347ff438-057c-4daf-a12d-a5b48f69a691" />
+
+* **Visual EQ (equalizer / sound adjustment):**  
+  You can adjust the balance of low, mid, and high frequencies. For example, you can make voices clearer by boosting the midrange, or reduce low rumbling noise by cutting the bass.
 
 ## Q&A
 
-**Q. Is it safe to unplug my earphones/headphones while ambient sound pass-through is active?**
+**Q. Is it okay to remove my earphones or headphones while ambient sound passthrough is active?**
 
-It depends on your setup, but by design, GarageBand does not output monitoring audio through the device's built-in speakers, so feedback (howling) will not occur when switching to the device's own speakers.
-However, **if your device is connected to external speakers**, feedback may occur. Please turn off Monitoring before unplugging your earphones/headphones.
+It depends on the situation. However, due to how GarageBand works, monitoring audio is not played through the device's built-in speakers, so feedback will not occur in that case. It is safe when the audio output switches from external headphones or earphones to the device's built-in speakers.
 
-**Q. Does using this affect any device behaviors?**
+However, **if you are connected to external speakers**, feedback may occur. Turn off monitoring before unplugging your earphones or headphones.
 
-Because this feature uses the device's microphone continuously, device vibration (haptics) will be disabled while it is active. Also, although this rarely happens, some apps may not be able to use the microphone or may not play sound properly while it is running.
+**Q. Will ambient sound passthrough affect how my device works?**
+
+Because ambient sound passthrough uses the device's built-in microphone, device vibration features will stop working.
+
+This is uncommon, but some apps may be unable to access the microphone or may not produce sound while this project is running.
+
+**Q. Does this support noise cancellation?**
+
+No. This project does not provide active noise cancellation (ANC), the feature that cancels out surrounding sounds as found in products such as AirPods.
+
+GarageBand does not include a built-in plugin that converts audio into an inverted phase, and `AUSoundIsolation`, which reduces environmental noise, introduces latency. For these reasons, this project does not support active noise cancellation.
 
 ## About This Project
-This project file contains no copyrighted materials, external audio assets, or third-party plug-ins.
+
+This project does not include any copyrighted works, audio assets, or plugins.
 
 
-# 日本語 (Japanese)
+# Hear Throguh Pro (日本語)
 
-外部音取り込み機能（ライブリスニングなど）が利用できないイヤホンやヘッドフォンでも外部音を取り込めるようにしました。
+外部音取り込み機能（ライブリスニングなど）に対応していないイヤホンやヘッドホンでも、周囲の音を聞けるようにしました。
 しかし、従来の方法とは異なりGarageBandのモニタリング機能を活用して周囲の音を取り込みます。
-ただ取り込むだけではなく、Apple純正のプラグインを使ってチューニングいたしました。
+さらに、Apple純正のプラグインを使用して、聞き取りやすい音になるよう調整しています。
 また、そのチューニングが自分に合わなかった場合でも、自分の好みに合わせてチューニングが可能です。
 
 ## 動作環境
 
-* **対応デバイス:** iPhone, iPad, Mac　<br>
+* **対応デバイス:** iPhone, iPad, Mac  
 （MacBook や iMac では本体内蔵マイクをそのまま利用できます。Mac mini や Mac Studio など、マイクが内蔵されていないデスクトップ型のMacの場合は、お手数をおかけしますが、マイク付きイヤホンや外付けマイクを接続して入力デバイスを選択してください。）
 * **推奨OS:** iOS 18 / iPadOS 18 / macOS Sequoia 以降推奨（※OS 17.7.10で作成）
 * **必要アプリ:** GarageBand
@@ -154,14 +258,14 @@ This project file contains no copyrighted materials, external audio assets, or t
 
 * **完全無料・広告なし:**
   広告や課金要素などは一切含まれておらず、完全無料で外部音取り込みをお楽しみいただけます。
-* **全てのイヤホン・ヘッドホンで利用可能:**
+* **さまざまなイヤホン・ヘッドホンで利用可能:**
   外部音取り込み機能（ライブリスニングなど）が利用できないイヤホン・ヘッドホンで外音を取り込めます。
 * **ゲームや音楽を聴きながら使える:**
   バックグラウンドで動作するため、ゲームや動画・音楽を楽しみながら周囲の音（呼びかけやインターホンなど）を同時に聞くことができます。
 * **自分好みに音響をカスタマイズ可能:**
   雑音のカット具合や音の聴こえ方を、自分の環境や好みに合わせて自由に調整できます。
 * **私の聴感:**
-  環境ノイズを減らすAUSoundIsolation(人工知能)を使用しているため、若干遅れて聞こえる場合があります。音質は違和感の少ない自然な聴こえ方です。
+  環境ノイズを低減するApple純正のプラグイン「AUSoundIsolation」を使用しているため、音声に若干の遅延が発生する場合があります。音質は違和感の少ない自然な聴こえ方です。
 
 ## iPhone・iPadで使う場合
 
@@ -171,11 +275,11 @@ This project file contains no copyrighted materials, external audio assets, or t
 
 1. `設定` > `アプリ` > `GarageBand` に移動します。
 
-<img width="277" height="600" alt="Background App Reflesh" src="https://github.com/user-attachments/assets/60e48841-9288-4865-8cb3-ec060bb9ebf4" />
+<img width="277" height="600" alt="Background App Refresh" src="https://github.com/user-attachments/assets/60e48841-9288-4865-8cb3-ec060bb9ebf4" />
 
 2. `アプリのバックグラウンド更新` を有効にします。
 
-<img width="277" height="600" alt="Enable AU Extentions" src="https://github.com/user-attachments/assets/48410786-1a50-464f-9dca-e43f902439f3" />
+<img width="277" height="600" alt="Enable AU Extensions" src="https://github.com/user-attachments/assets/48410786-1a50-464f-9dca-e43f902439f3" />
 
 3. `Apple製Audio Unit拡張機能を有効にする` を有効にします。
 
@@ -220,11 +324,11 @@ This project file contains no copyrighted materials, external audio assets, or t
 
 5. Hear Through トラックのボリュームを調整します。
 
-6. そのままゲームや音楽アプリを開いても、バックグラウンドで外音取り込みが継続します。
+6. そのままゲームや音楽アプリなどを起動しても、バックグラウンドで外音取り込みが継続します。
 
 ### 信号の流れ（シグナルチェーン）とカスタマイズ方法
 
-`モニタリング` > `Multiband Compressor（音の遠近補正）` > `AUSoundIsolation（環境ノイズ除去）` > `Equalizer（補正用）` > `PeakLimiter（ゲインとして使用）` > `Equalizer（Visual EQ）`
+`モニタリング` > `Compressor（音の遠近補正）` > `AUSoundIsolation（環境ノイズ除去）` > `Equalizer（補正用）` > `PeakLimiter（ゲインとして使用）` > `Equalizer（Visual EQ）`
 
 GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
 
@@ -249,7 +353,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
   Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
 
 * **PeakLimiter（ゲインとして使用）:**
-  デフォルトでは +30dB に設定してあります。
+  そのままでは音が小さすぎるため、デフォルトでは +30dB に設定してあります。
 
 <img width="600" height="277" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
 
@@ -314,7 +418,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 6. Hear Through トラックのボリュームを調整します。
 
-7. そのままゲームや音楽アプリを開いても、バックグラウンドで外音取り込みが継続します。
+7. そのままゲームや音楽アプリなどを起動しても、バックグラウンドで外音取り込みが継続します。
 
 ### 信号の流れ（シグナルチェーン）とカスタマイズ方法
 
@@ -345,7 +449,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
   Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
 
 * **PeakLimiter（ゲインとして使用）:**
-  デフォルトでは +30dB に設定してあります。
+  そのままでは音が小さすぎるため、デフォルトでは +30dB に設定してあります。
 
 <img width="600" height="391" alt="EQ (macOS)" src="https://github.com/user-attachments/assets/347ff438-057c-4daf-a12d-a5b48f69a691" />
 
@@ -354,7 +458,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 ## Q&A
 
-**Q. 外音取り込みをした状態でイヤホン・ヘッドホンを抜いても大丈夫ですか？**
+**Q. 外音取り込み中にイヤホン・ヘッドホンを取り外しても問題ありませんか？**
 
 場合によって異なりますが、GarageBandのシステム上、デバイス本体のスピーカーからはモニタリングしないためハウリングもしません。外部ヘッドホン・イヤホンから本体のスピーカーに切り替わる場合なら大丈夫です。
 ただし、**外部スピーカーに接続している場合**はハウリングする可能性がございますので、モニタリングをオフにしてからイヤホン・ヘッドホンをお抜きください。
@@ -367,7 +471,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 **Q. ノイズキャンセリングはできますか？**
 
 AirPodsなどのような「周囲の音を打ち消す機能（アクティブノイズキャンセリング）」は備わっていないため、できません。
-GarageBandには逆位相に変換するプラグインがデフォルトで組み込まれていないことと、環境ノイズを減らす `AUSoundIsolation` で遅延が発生するため、理論上不可能です。
+GarageBandには逆位相に変換するプラグインがデフォルトで組み込まれていないことと、環境ノイズを減らす `AUSoundIsolation` で遅延が発生するため、本プロジェクトでは、アクティブノイズキャンセリングには対応していません。
 
 ## 本プロジェクトについて
 
