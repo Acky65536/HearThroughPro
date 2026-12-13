@@ -248,8 +248,6 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 * **AUSoundIsolation（環境ノイズ除去）:**
   Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
 
-<img width="600" height="277" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
-
 * **PeakLimiter（ゲインとして使用）:**
   デフォルトでは +30dB に設定してあります。
 
