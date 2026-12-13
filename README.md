@@ -162,9 +162,9 @@ This project file contains no copyrighted materials, external audio assets, or t
 * **私の聴感:**
   環境ノイズを減らすAUSoundIsolation(人工知能)を使用しているため、若干遅れて聞こえる場合があります。音質は違和感の少ない自然な聴こえ方です。
 
-## 初回のセットアップ
+## iPhone・iPadで使う場合
 
-### iPhone・iPad
+### 初回のセットアップ
 
 <img width="554" height="600" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
 
@@ -199,7 +199,7 @@ This project file contains no copyrighted materials, external audio assets, or t
    
 9. `マルチトラック録音` を有効にします。
 
-## 使い方
+### 使い方
 
 1. イヤホン・ヘッドホンを端末に接続します。
 
@@ -221,9 +221,9 @@ This project file contains no copyrighted materials, external audio assets, or t
 
 6. そのままゲームや音楽アプリを開いても、バックグラウンドで外音取り込みが継続します。
 
-## 信号の流れ（シグナルチェーン）とカスタマイズ方法
+### 信号の流れ（シグナルチェーン）とカスタマイズ方法
 
-`モニタリング` > `Compressor（音の遠近補正）` > `AUSoundIsolation（環境ノイズ除去）` > `Equalizer` > `PeakLimiter（ゲインとして使用）`
+`モニタリング` > `Multiband Compressor（音の遠近補正）` > `AUSoundIsolation（環境ノイズ除去）` > `Equalizer（補正用）` > `PeakLimiter（ゲインとして使用）` > `Equalizer（Visual EQ）`
 
 GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
 
@@ -247,15 +247,80 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 * **AUSoundIsolation（環境ノイズ除去）:**
   Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
 
+<img width="600" height="277" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
+
+* **PeakLimiter（ゲインとして使用）:**
+  デフォルトでは +30dB に設定してあります。
+
 <img width="600" height="277" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
 
 * **Visual EQ（イコライザー / 音質調整）:**
   低音・中音・高音のバランスを調整できます。「人の声をもっとハッキリさせたい（中音域アップ）」「ゴーッという低い雑音を減らしたい（低音域カット）」といった調整が可能です。
 
-<img width="600" height="277" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
+## Macで使う場合
+
+### 初回のセットアップ
+
+1. `Hear Through Pro.band.zip` をダウンロードします。
+
+2. Finderやデスクトップを開き、ダウンロードした `Hear Through Pro.band.zip` を解凍します。
+
+3. 解凍した `Hear Through Pro.band` をGarageBandで開きます。
+
+4. `command + ,` でGarageBandの設定を開きます。
+
+5. `Apple製Audio Unit拡張機能を有効にする` を有効にします。
+
+6. 入力デバイスが `本体のマイク`、 出力デバイスが `外部ヘッドホン` になっていることをご確認ください。
+
+7. 設定を閉じます。
+
+8. エディター上で `option + t` でトラックヘッダの設定を開きます。
+
+9. `Mute`、 `Solo`、 `Record Enable`、 `Input Monitoring` が有効になっていることをご確認ください。
+
+### 使い方
+
+1. イヤホン・ヘッドホンを端末に接続します。
+
+2. `Hear Through Pro.band` をGarageBandで開きます。
+
+3. `command + ,` でGarageBandの設定を開き、入力デバイスが `本体のマイク`、 出力デバイスが `外部ヘッドホン` になっていることをご確認ください。
+
+4. 耳や機材へのダメージを防ぐため、Hear Through トラックのボリュームが `0` になっていることを確認してください。
+
+5. モニタリングをオンにします（モニタリングのボタンが橙色になります）。
+
+6. Hear Through トラックのボリュームを調整します。
+
+7. そのままゲームや音楽アプリを開いても、バックグラウンドで外音取り込みが継続します。
+
+### 信号の流れ（シグナルチェーン）とカスタマイズ方法
+
+`モニタリング` > `Multiband Compressor（音の遠近補正）` > `AUSoundIsolation（環境ノイズ除去）` > `Equalizer（補正用）` > `PeakLimiter（ゲインとして使用）` > `Equalizer（Visual EQ）`
+
+GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
+
+**プラグイン設定画面を開く方法**
+
+`ミキサーボタン` > `プラグインとEQ`
+
+* **Multiband Compressor（音の遠近補正）:**
+  小さな音を聞き取りやすくしつつ、ドアが閉まる音などの「突然の大きな音」を抑えて耳を守る役割をします。
+  
+  * デフォルトでは `2.5:1` に設定されています。
+  * 比率を下げるほど、小さな音が聞こえにくく、大きな音が大きく聞こえます。
+  * 比率を上げるほど、小さな音を聞こえやすくし、大きな音を抑えます。
+  * 耳や機材へのダメージを防ぐため、高音になるほど、大きな音を抑えています。
+
+* **AUSoundIsolation（環境ノイズ除去）:**
+  Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
 
 * **PeakLimiter（ゲインとして使用）:**
   デフォルトでは +30dB に設定してあります。
+
+* **Visual EQ（イコライザー / 音質調整）:**
+  低音・中音・高音のバランスを調整できます。「人の声をもっとハッキリさせたい（中音域アップ）」「ゴーッという低い雑音を減らしたい（低音域カット）」といった調整が可能です。
 
 ## Q&A
 
