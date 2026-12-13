@@ -200,7 +200,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 ## 初回のセットアップ
 
-<img width="600" height="649" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
+<img width="554" height="600" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
 
 1. `設定` > `アプリ` > `GarageBand` に移動します。
 
@@ -223,7 +223,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 6. 解凍した `Hear Through Pro.band` をGarageBandで開きます。
 
-<img width="649" height="600" alt="Advanced Settings" src="https://github.com/user-attachments/assets/67cdd137-5808-4928-bff0-d4b48b6a394e" />
+<img width="600" height="554" alt="Advanced Settings" src="https://github.com/user-attachments/assets/67cdd137-5808-4928-bff0-d4b48b6a394e" />
 
 7. `Hear Through Pro.band` にて、`設定` > `詳細` に移動します。
 
