@@ -142,6 +142,13 @@ This project file contains no copyrighted materials, external audio assets, or t
 ただ取り込むだけではなく、Apple純正のプラグインを使ってチューニングいたしました。
 また、そのチューニングが自分に合わなかった場合でも、自分の好みに合わせてチューニングが可能です。
 
+## 動作環境
+
+* **対応デバイス:** iPhone, iPad, Mac
+* **推奨OS:** iOS 18 / iPadOS 18 / macOS Sequoia 以降推奨（※OS 17.7.10で作成）
+* **必要アプリ:** GarageBand
+* **推奨機器:** イヤホン・ヘッドホン（※遅延防止のため有線を強く推奨）
+
 ## 主な特徴
 
 * **完全無料・広告なし:**
@@ -154,49 +161,6 @@ This project file contains no copyrighted materials, external audio assets, or t
   雑音のカット具合や音の聴こえ方を、自分の環境や好みに合わせて自由に調整できます。
 * **私の聴感:**
   環境ノイズを減らすAUSoundIsolation(人工知能)を使用しているため、若干遅れて聞こえる場合があります。音質は違和感の少ない自然な聴こえ方です。
-
-## 信号の流れ（シグナルチェーン）とカスタマイズ方法
-
-`モニタリング` > `Compressor（音の遠近補正）` > `AUSoundIsolation（環境ノイズ除去）` > `Equalizer` > `PeakLimiter（ゲインとして使用）`
-
-GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
-
-<img width="600" height="277" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
-
-**プラグイン設定画面を開く方法**
-
-`ミキサーボタン` > `プラグインとEQ`
-
-<img width="600" height="277" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
-
-* **Compressor（音の遠近補正）:**
-  小さな音を聞き取りやすくしつつ、ドアが閉まる音などの「突然の大きな音」を抑えて耳を守る役割をします。
-  
-  * デフォルトでは `2.5:1` に設定されています。
-  * 比率を下げるほど、小さな音が聞こえにくく、大きな音が大きく聞こえます。
-  * 比率を上げるほど、小さな音を聞こえやすくし、大きな音を抑えます。
-  
-<img width="600" height="277" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
-
-* **AUSoundIsolation（環境ノイズ除去）:**
-  Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
-
-<img width="600" height="277" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
-
-* **Visual EQ（イコライザー / 音質調整）:**
-  低音・中音・高音のバランスを調整できます。「人の声をもっとハッキリさせたい（中音域アップ）」「ゴーッという低い雑音を減らしたい（低音域カット）」といった調整が可能です。
-
-<img width="600" height="277" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
-
-* **PeakLimiter（ゲインとして使用）:**
-  デフォルトでは +30dB に設定してあります。
-
-## 動作環境
-
-* **対応デバイス:** iPhone, iPad, Mac
-* **推奨OS:** iOS 18 / iPadOS 18 / macOS Sequoia 以降推奨（※OS 17.7.10で作成）
-* **必要アプリ:** GarageBand
-* **推奨機器:** イヤホン・ヘッドホン（※遅延防止のため有線を強く推奨）
 
 ## 初回のセットアップ
 
@@ -254,6 +218,42 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 5. Hear Through トラックのボリュームを調整します。
 
 6. そのままゲームや音楽アプリを開いても、バックグラウンドで外音取り込みが継続します。
+
+## 信号の流れ（シグナルチェーン）とカスタマイズ方法
+
+`モニタリング` > `Compressor（音の遠近補正）` > `AUSoundIsolation（環境ノイズ除去）` > `Equalizer` > `PeakLimiter（ゲインとして使用）`
+
+GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
+
+<img width="600" height="277" alt="Plugin Setting" src="https://github.com/user-attachments/assets/0bf44c83-2d77-462a-aa29-0d318821fd06" />
+
+**プラグイン設定画面を開く方法**
+
+`ミキサーボタン` > `プラグインとEQ`
+
+<img width="600" height="277" alt="Comp" src="https://github.com/user-attachments/assets/943273c4-7435-4341-b7b6-41b171730c89" />
+
+* **Compressor（音の遠近補正）:**
+  小さな音を聞き取りやすくしつつ、ドアが閉まる音などの「突然の大きな音」を抑えて耳を守る役割をします。
+  
+  * デフォルトでは `2.5:1` に設定されています。
+  * 比率を下げるほど、小さな音が聞こえにくく、大きな音が大きく聞こえます。
+  * 比率を上げるほど、小さな音を聞こえやすくし、大きな音を抑えます。
+  
+<img width="600" height="277" alt="AUSoundIsolation" src="https://github.com/user-attachments/assets/a8045109-0123-4ed1-a42a-8e4ce02d169b" />
+
+* **AUSoundIsolation（環境ノイズ除去）:**
+  Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
+
+<img width="600" height="277" alt="EQ" src="https://github.com/user-attachments/assets/bc0c60c6-22dd-4760-ad2f-756a3c160a11" />
+
+* **Visual EQ（イコライザー / 音質調整）:**
+  低音・中音・高音のバランスを調整できます。「人の声をもっとハッキリさせたい（中音域アップ）」「ゴーッという低い雑音を減らしたい（低音域カット）」といった調整が可能です。
+
+<img width="600" height="277" alt="PeakLimitter" src="https://github.com/user-attachments/assets/2ff87458-a122-42da-a448-9aab7c223260" />
+
+* **PeakLimiter（ゲインとして使用）:**
+  デフォルトでは +30dB に設定してあります。
 
 ## Q&A
 
