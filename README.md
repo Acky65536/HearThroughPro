@@ -164,6 +164,8 @@ This project file contains no copyrighted materials, external audio assets, or t
 
 ## 初回のセットアップ
 
+### iPhone・iPad
+
 <img width="554" height="600" alt="Settings" src="https://github.com/user-attachments/assets/3949ddbd-63bb-47af-8161-def6adff1012" />
 
 1. `設定` > `アプリ` > `GarageBand` に移動します。
