@@ -144,7 +144,8 @@ This project file contains no copyrighted materials, external audio assets, or t
 
 ## 動作環境
 
-* **対応デバイス:** iPhone, iPad, Mac
+* **対応デバイス:** iPhone, iPad, Mac　<br>
+（MacBook や iMac では本体内蔵マイクをそのまま利用できます。Mac mini や Mac Studio など、マイクが内蔵されていないデスクトップ型のMacの場合は、お手数をおかけしますが、マイク付きイヤホンや外付けマイクを接続して入力デバイスを選択してください。）
 * **推奨OS:** iOS 18 / iPadOS 18 / macOS Sequoia 以降推奨（※OS 17.7.10で作成）
 * **必要アプリ:** GarageBand
 * **推奨機器:** イヤホン・ヘッドホン（※遅延防止のため有線を強く推奨）
