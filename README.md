@@ -284,7 +284,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 7. 設定を閉じます。
 
-<img width="350" height="228" alt="Track Setting (macOS)" src="https://github.com/user-attachments/assets/bcb9ccc5-1386-4194-a071-2676c063dc30" />
+<img width="600" height="391" alt="Track Setting (macOS)" src="https://github.com/user-attachments/assets/bcb9ccc5-1386-4194-a071-2676c063dc30" />
 
 8. エディター上で `option + t` でトラックヘッダの設定を開きます。
 
@@ -324,14 +324,14 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
 
-<img width="350" height="228" alt="Plugin Setting (macOS)" src="https://github.com/user-attachments/assets/c9fd306b-5c3b-4f5a-a07f-ada523551f28" />
+<img width="600" height="391" alt="Plugin Setting (macOS)" src="https://github.com/user-attachments/assets/c9fd306b-5c3b-4f5a-a07f-ada523551f28" />
 
 **プラグイン設定画面を開く方法**
 
 `ミキサーボタン` > `プラグインとEQ`
 
 <img width="400" height="598" alt="Comp (macOS)" src="https://github.com/user-attachments/assets/ab6ecf68-1f95-46b2-8a97-3558357ee176" />
-<img width="700" height="155" alt="Comp 2 (macOS)" src="https://github.com/user-attachments/assets/41f42619-58c7-4eaa-989a-e6229226c7d3" />
+<img width="600" height="133" alt="Comp 2 (macOS)" src="https://github.com/user-attachments/assets/41f42619-58c7-4eaa-989a-e6229226c7d3" />
 
 * **Multiband Compressor（音の遠近補正）:**
   小さな音を聞き取りやすくしつつ、ドアが閉まる音などの「突然の大きな音」を抑えて耳を守る役割をします。
@@ -349,7 +349,7 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 * **PeakLimiter（ゲインとして使用）:**
   デフォルトでは +30dB に設定してあります。
 
-<img width="350" height="228" alt="EQ (macOS)" src="https://github.com/user-attachments/assets/347ff438-057c-4daf-a12d-a5b48f69a691" />
+<img width="600" height="391" alt="EQ (macOS)" src="https://github.com/user-attachments/assets/347ff438-057c-4daf-a12d-a5b48f69a691" />
 
 * **Visual EQ（イコライザー / 音質調整）:**
   低音・中音・高音のバランスを調整できます。「人の声をもっとハッキリさせたい（中音域アップ）」「ゴーッという低い雑音を減らしたい（低音域カット）」といった調整が可能です。
