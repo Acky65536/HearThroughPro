@@ -264,19 +264,31 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 1. `Hear Through Pro.band.zip` をダウンロードします。
 
+<img width="600" height="574" alt="Uncompress (macOS)" src="https://github.com/user-attachments/assets/1d513776-ee39-42fa-baa0-f1aad373c3a2" />
+
 2. Finderやデスクトップを開き、ダウンロードした `Hear Through Pro.band.zip` を解凍します。
+
+<img width="600" height="708" alt="Hear Through Pro (macOS)" src="https://github.com/user-attachments/assets/14d154a1-15a1-43cc-8bb1-9be4660ab848" />
 
 3. 解凍した `Hear Through Pro.band` をGarageBandで開きます。
 
 4. `command + ,` でGarageBandの設定を開きます。
 
+<img width="600" height="519" alt="Settings (macOS)" src="https://github.com/user-attachments/assets/bc142335-a36c-4dfb-9f31-8b877bd555a5" />
+
 5. `Apple製Audio Unit拡張機能を有効にする` を有効にします。
+
+<img width="600" height="519" alt="Settings 2 (macOS)" src="https://github.com/user-attachments/assets/5961ab44-d713-4471-b61d-b314c4aabc35" />
 
 6. 入力デバイスが `本体のマイク`、 出力デバイスが `外部ヘッドホン` になっていることをご確認ください。
 
 7. 設定を閉じます。
 
+<img width="350" height="228" alt="Track Setting (macOS)" src="https://github.com/user-attachments/assets/bcb9ccc5-1386-4194-a071-2676c063dc30" />
+
 8. エディター上で `option + t` でトラックヘッダの設定を開きます。
+
+<img width="600" height="319" alt="Track Setting 2 (macOS)" src="https://github.com/user-attachments/assets/c1c0e708-8afd-4f47-a193-f43aa17fbceb" />
 
 9. `Mute`、 `Solo`、 `Record Enable`、 `Input Monitoring` が有効になっていることをご確認ください。
 
@@ -284,13 +296,23 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 1. イヤホン・ヘッドホンを端末に接続します。
 
+<img width="600" height="708" alt="Hear Through Pro (macOS)" src="https://github.com/user-attachments/assets/5bba438d-2105-4f22-a566-56f89324162c" />
+
 2. `Hear Through Pro.band` をGarageBandで開きます。
+
+<img width="600" height="519" alt="Settings 2 (macOS)" src="https://github.com/user-attachments/assets/213b6917-12b5-4c23-9281-1fb680ceb16d" />
 
 3. `command + ,` でGarageBandの設定を開き、入力デバイスが `本体のマイク`、 出力デバイスが `外部ヘッドホン` になっていることをご確認ください。
 
+<img width="600" height="458" alt="Volume Zero (macOS)" src="https://github.com/user-attachments/assets/fcdc331c-7573-49f6-b3bd-c028e0ca0dc1" />
+
 4. 耳や機材へのダメージを防ぐため、Hear Through トラックのボリュームが `0` になっていることを確認してください。
 
+<img width="600" height="475" alt="Monitoring On (macOS)" src="https://github.com/user-attachments/assets/d59396f8-0546-45bf-8923-c9b09ef9e3a0" />
+
 5. モニタリングをオンにします（モニタリングのボタンが橙色になります）。
+
+<img width="600" height="526" alt="Change Volume (macOS)" src="https://github.com/user-attachments/assets/e9909af6-acf2-4f8c-bd3e-41b57dbb11fd" />
 
 6. Hear Through トラックのボリュームを調整します。
 
@@ -302,9 +324,14 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
 
 GarageBandのプラグイン設定画面から、各エフェクトを自由にカスタマイズできます。
 
+<img width="350" height="228" alt="Plugin Setting (macOS)" src="https://github.com/user-attachments/assets/c9fd306b-5c3b-4f5a-a07f-ada523551f28" />
+
 **プラグイン設定画面を開く方法**
 
 `ミキサーボタン` > `プラグインとEQ`
+
+<img width="600" height="897.6" alt="Comp (macOS)" src="https://github.com/user-attachments/assets/ab6ecf68-1f95-46b2-8a97-3558357ee176" />
+<img width="700" height="155" alt="Comp 2 (macOS)" src="https://github.com/user-attachments/assets/41f42619-58c7-4eaa-989a-e6229226c7d3" />
 
 * **Multiband Compressor（音の遠近補正）:**
   小さな音を聞き取りやすくしつつ、ドアが閉まる音などの「突然の大きな音」を抑えて耳を守る役割をします。
@@ -314,11 +341,15 @@ GarageBandのプラグイン設定画面から、各エフェクトを自由に�
   * 比率を上げるほど、小さな音を聞こえやすくし、大きな音を抑えます。
   * 耳や機材へのダメージを防ぐため、高音になるほど、大きな音を抑えています。
 
+<img width="600" height="216" alt="AUSoundIsolation (macOS)" src="https://github.com/user-attachments/assets/1f58a7ad-2a8a-48fc-b143-3be215e3fd90" />
+
 * **AUSoundIsolation（環境ノイズ除去）:**
   Apple純正のノイズ分離機能です。エアコンの音や街の騒音などの「環境ノイズ」をどれくらい減らすかを調整できます。
 
 * **PeakLimiter（ゲインとして使用）:**
   デフォルトでは +30dB に設定してあります。
+
+<img width="350" height="228" alt="EQ (macOS)" src="https://github.com/user-attachments/assets/347ff438-057c-4daf-a12d-a5b48f69a691" />
 
 * **Visual EQ（イコライザー / 音質調整）:**
   低音・中音・高音のバランスを調整できます。「人の声をもっとハッキリさせたい（中音域アップ）」「ゴーッという低い雑音を減らしたい（低音域カット）」といった調整が可能です。
