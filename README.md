@@ -10,7 +10,7 @@ If the default tuning does not suit your preferences, you can customize it to yo
 
 * **Supported devices:** iPhone, iPad, and Mac  
   (MacBooks and iMacs can use their built-in microphones. If you are using a desktop Mac without a built-in microphone, such as a Mac mini or Mac Studio, connect an earphone/headset with a microphone or an external microphone, then select it as the input device.)
-* **Recommended OS:** iOS 18 / iPadOS 18 / macOS Sequoia or later recommended (Created on OS 17.7.10.)
+* **Recommended OS:** iOS 18 / iPadOS 18 / macOS Tahoe (macOS26) or later recommended (Created on OS 17.7.10.)
 * **Required app:** GarageBand
 * **Recommended equipment:** Earphones or headphones (Wired connections are strongly recommended to avoid latency.)
 
@@ -250,7 +250,7 @@ This project does not include any copyrighted works, audio assets, or plugins.
 
 * **対応デバイス:** iPhone, iPad, Mac  
 （MacBook や iMac では本体内蔵マイクをそのまま利用できます。Mac mini や Mac Studio など、マイクが内蔵されていないデスクトップ型のMacの場合は、お手数をおかけしますが、マイク付きイヤホンや外付けマイクを接続して入力デバイスを選択してください。）
-* **推奨OS:** iOS 18 / iPadOS 18 / macOS Sequoia 以降推奨（※OS 17.7.10で作成）
+* **推奨OS:** iOS 18 / iPadOS 18 / macOS Tahoe (macOS26) 以降推奨（※OS 17.7.10で作成）
 * **必要アプリ:** GarageBand
 * **推奨機器:** イヤホン・ヘッドホン（※遅延防止のため有線を強く推奨）
 
